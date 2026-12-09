@@ -1,0 +1,13 @@
+# IDE & root temporary files
+.idea/
+package-lock.json
+
+# Backend folder is tracked on the `backend` branch
+API/
+
+# Android generated & local files
+Android/.gradle/
+Android/.idea/
+Android/local.properties
+Android/build/
+Android/app/build/
